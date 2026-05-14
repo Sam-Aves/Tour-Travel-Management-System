@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+
+  <!-- Font Awesome CDN Link -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+  <!-- Custom CSS File Link -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Login Form Container -->
+  <div class="login-form-container">
+    <a href="index.php" class="fas fa-times" id="form-close"></a>
+    <form action="login.php" method="post" autocomplete="off">
+      <h3>LOGIN</h3>
+
+      <!-- Email Input with Name Attribute -->
+      <div class="input-container">
+        <i class="fas fa-envelope icon"></i>
+        <input type="email" name="email" class="box" placeholder="Enter Your Email" autocomplete="off" required>
+      </div>
+
+      <!-- Password Input with Name Attribute -->
+      <div class="input-container">
+        <i class="fas fa-lock icon"></i>
+        <input type="password" name="password" class="box" placeholder="Enter Your Password" autocomplete="new-password" required>
+      </div>
+
+      <input type="submit" value="Login Now" class="btn">
+      <input type="checkbox" id="remember">
+      <label for="remember">Remember me</label>
+      <p>Don't have an account? <a href="register.html" target="_self" id="register-link">Register Now</a></p>
+    </form>
+  </div>
+</body>
+</html>

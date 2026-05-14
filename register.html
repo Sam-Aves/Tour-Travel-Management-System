@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register</title>
+
+  <!-- Font Awesome CDN Link -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+  <!-- Custom CSS File Link -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Registration Form Container -->
+  <div class="register-form-container">
+    <a href="index.php" class="fas fa-times" id="form-close"></a> <!-- Close button redirects back to index.php -->
+    
+    <!-- Form Submission: Action points to 'register.php' -->
+    <form action="register.php" method="post">
+      <h3>REGISTER</h3>
+      
+      <!-- First Name Input -->
+      <div class="input-container">
+        <i class="fas fa-user icon"></i>
+        <input type="text" class="box" name="firstName" placeholder="Enter Your First Name" required>
+      </div>
+      
+      <!-- Last Name Input -->
+      <div class="input-container">
+        <i class="fas fa-user icon"></i>
+        <input type="text" class="box" name="lastName" placeholder="Enter Your Last Name" required>
+      </div>
+      
+      <div class="input-container">
+        <i class="fas fa-envelope icon"></i>
+        <input type="email" class="box" name="email" placeholder="Enter Your Email" required autocapitalize="none">
+      </div>
+    
+      <!-- Password Input -->
+      <div class="input-container">
+        <i class="fas fa-lock icon"></i>
+        <input type="password" class="box" name="password" placeholder="Enter Your Password" required>
+      </div>
+      
+      <!-- Submit Button -->
+      <input type="submit" value="Register Now" class="btn">
+    
+    <!-- Redirect to Login Page -->
+    <p>Already have an account? <a href="login.html">Login Here</a></p>
+  </div>
+</form>
+</body>
+</html>

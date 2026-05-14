@@ -1,0 +1,1077 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@200;300;400;600;700&display=swap');
+:root{
+    --orange:#ffa500;
+}
+*{
+    font-family:'Nunito',sans-serif;
+    margin: 0; padding: 0;
+    box-sizing: border-box;
+    text-transform: capitalize;
+    outline:none;  border:none;
+    text-decoration:none;
+    transition:all.2s linear;
+}
+*::selection{
+    background:var(--orange) ;
+    color:#fff;
+}
+html{
+    font-size:62.5%;
+    overflow-x:hidden;
+    scroll-padding-top: 6rem;
+    scroll-behavior:smooth;
+}
+section{
+    padding: 2rem 9%;
+}
+.heading{
+    text-align:center;
+    padding:2.5rem 0;
+}
+.heading span{
+    font-size: 3.5rem;
+    background:rgba(255,165, 0, .2);
+    color:var(--orange);
+    border-radius:.5rem;
+    padding: .2rem 1rem;
+}
+.heading span.span{
+    background: none;
+}
+.btn{
+    display: inline-block;
+    margin-top:1rem;
+    background: var(--orange);
+    color:#fff;
+    padding:.8rem 3rem;
+    border:.2rem solid var(--orange);
+    cursor:pointer;
+    font-size: 1.7rem;
+}
+.btn:hover{
+    background: rgba(255,165, 0, .2);
+    color: var(--orange);
+}
+header{
+    position:fixed;
+    top:0; left:0; right:0;
+    background: #333;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem 9%;
+}
+header .logo{
+   font-size: 2.5rem;
+   font-weight: bolder; 
+   color: #fff;
+   text-transform: uppercase;
+}
+header .logo span{
+    color: var(--orange);
+}
+header .navbar a {
+    color: #fff;
+    font-size: 2rem;
+    margin: 0.8rem;
+}
+header .navbar a:hover{
+    color:  var(--orange);
+}
+header .icons i {
+    font-size: 2.5rem;
+    color: #fff;
+    cursor: pointer;
+    margin-right: 2rem;
+}
+header .icons i:hover {
+    color: var(--orange);
+}
+.icons a {
+  color: #fff;
+  font-size: 24px;
+  text-decoration: none;
+}
+.icons a:hover {
+  color: orange;
+}
+.login-form-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    min-height: 100vh;
+    width: 100%;
+    background:rgba(202, 72, 72, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.login-form-container form .box{
+    text-transform: none;
+}
+
+.register-form-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    min-height: 100vh;
+    width: 100%;
+    background:rgba(0, 0, 0, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.register-form-container form .box{
+    text-transform: none;
+}
+
+form {
+    padding: 2rem;
+    border-radius: 0.5rem;
+    background:#fff;
+    width: 40rem;
+    max-width: 90%;
+    box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+form h3 {
+    font-size: 2.5rem;
+    color: #444;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+}
+
+.input-container {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    border: 1px solid rgba(0, 0, 0, 0.3);
+    border-radius: 0.3rem;
+    padding: 1.5rem;
+}
+
+.input-container .icon {
+    margin-right: 0.5rem;
+    font-size: 1.5rem;
+    color: #999;
+}
+
+.input-container .box {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.2rem;
+    border: none;
+    outline: none;
+}
+
+form .btn {
+    display: block;
+    width: 100%;
+    padding: 1rem;
+    background: #fca311;
+    color: #fff;
+    border: none;
+    border-radius: 0.3rem;
+    font-size: 1.7rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+form .btn:hover {
+    background: darkorange;
+}
+
+form p {
+    padding: 0.5rem 0;
+    font-size: 1.5rem;
+    color: #666;
+}
+
+form p a {
+    color: #fca311;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+form p a:hover {
+    color: darkorange;
+    text-decoration: underline;
+}
+
+#form-close {
+    position: absolute;
+    top: 2rem;
+    right: 3rem;
+    font-size: 3.5rem;
+    color: #fff;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+#form-close:hover {
+    color: darkorange;
+}
+
+
+
+#menu-bar{
+    color:#fff;
+    border: .1rem solid #fff;
+    border-radius: .5rem;
+    font-size: 3rem;
+    padding: .5rem 1.2rem;
+    cursor: pointer;
+    display:none;
+}
+.home {
+    min-height: 100vh;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   flex-flow: column;
+   position: relative;
+   z-index: 0;
+}
+.home .content{
+    text-align: center;
+}
+.home .content h3 {
+    font-size: 4.5rem;
+    color:#fff;
+    text-transform: uppercase;
+    text-shadow: 0 .3rem .5rem rgba(0,0,0,.1);
+}
+.home .content p{
+    font-size: 2.5rem;
+    color:#fff;
+    padding: .5rem 0;
+}
+.home .video-container video{
+    position: absolute;
+    top: 0; left: 0;
+    z-index:-1;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.home .controls{
+    padding: 1rem;
+    border-radius: 5rem;
+    background: rgba(0,0,0,.7);
+    position: relative;
+    top: 10rem;
+}
+.home .controls .vid-btn{
+    height: 2rem;
+    width: 2rem;
+    display:inline-block;
+    border-radius: 50%;
+    background: #fff;
+    cursor: pointer;
+    margin: 0 .5rem;
+}
+.home .controls .vid-btn.active {
+    background: var(--orange);
+}           
+.book {
+    padding: 4rem 2rem;
+    
+}
+
+.book .heading {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.book .heading span {
+    font-size: 3rem;
+    color:var(--orange);
+}
+
+.book .row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    align-items: center;
+    justify-content: center; /* Center align items */
+}
+
+.book .row .image {
+    flex: 1 1 40rem;
+    max-width: 100%;
+}
+
+.book .row .image img {
+    width: 100%; /* Ensure image is responsive */
+    height: auto;
+    border-radius: 1rem; /* Rounded corners for the image */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.book form {
+    flex: 1 1 40rem;
+    padding: 2rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    border-radius: 0.5rem;
+    background: #fff; /* White background for the form */
+}
+
+.book .inputbox {
+    margin-bottom: 1.5rem; /* Space between input boxes */
+}
+
+.book .inputbox input {
+    width: 100%;
+    padding: 1rem;
+    border: 2px solid #ddd; /* Light border */
+    border-radius: 0.5rem; /* Rounded corners */
+    font-size: 1.6rem;
+    color: #333;
+    transition: border 0.3s; /* Smooth border transition */
+}
+
+.book .inputbox input:focus {
+    border-color: #ff6a00; /* Change border color on focus */
+    outline: none; /* Remove outline */
+}
+
+.book .inputbox h3 {
+    font-size: 1.8rem;
+    color: #555; /* Darker color for labels */
+    margin-bottom: 0.5rem; /* Space below labels */
+}
+
+.book .btn {
+    display: inline-block;
+    padding: 1rem 2rem;
+    font-size: 1.7rem;
+    color: #fff;
+    background: #ff6a00; /* Attractive button color */
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s; /* Transition for hover effects */
+}
+.book .btn:hover {
+    background: #e55a00; /* Darker shade on hover */
+    transform: scale(1.05); /* Slight scale effect */
+}
+
+.book .btn:focus {
+    outline: none; /* Remove outline on focus */
+}
+
+/* Packages Section Styles */
+.packages .box-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.packages .box-container .box {
+    flex: 1 1 30rem; /* Flex-grow, flex-shrink, flex-basis */
+    border-radius: 0.5rem;
+    overflow: hidden;
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+    position: relative;
+    background-color: #fff;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+    cursor: pointer;
+}
+
+.packages .box-container .box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 1.5rem 2.5rem rgba(0, 0, 0, 0.2);
+    background-color: #f9f9f9;
+}
+
+.packages .box-container .box img {
+    height: 25rem;
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.packages .box-container .box:hover img {
+    transform: scale(1.1);
+}
+
+.packages .box-container .box .content {
+    padding: 2rem;
+    backface-visibility: hidden;
+    transition: transform 0.6s;
+}
+
+.packages .box-container .box:hover .content {
+    transform: rotateY(180deg);
+}
+
+.packages .box-container .box .content h3 {
+    font-size: 2rem;
+    color: #333;
+}
+
+.packages .box-container .box .content h3 i {
+    color: var(--orange);
+}
+
+.packages .box-container .box .content p {
+    font-size: 1.7rem;
+    color: #666;
+    padding: 1rem 0;
+}
+
+/* Flip Card - Hidden Back Content */
+.packages .box-container .box .back-content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    padding: 2rem;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transform: rotateY(180deg);
+    backface-visibility: hidden;
+    transition: transform 0.6s;
+}
+
+.packages .box-container .box:hover .back-content {
+    transform: rotateY(0);
+}
+
+.packages .box-container .box .back-content h4 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.packages .box-container .box .back-content ul {
+    list-style: none;
+    font-size: 1.6rem;
+    color: #666;
+}
+
+.packages .box-container .box .back-content ul li {
+    margin: 0.5rem 0;
+}
+
+/* Stars for Reviews */
+.packages .box-container .box .content .stars i {
+    font-size: 1.7rem;
+    color: var(--orange);
+}
+
+/* Price Section */
+.packages .box-container .box .content .price {
+    font-size: 2rem;
+    color: #333;
+    padding-top: 1rem;
+}
+
+.packages .box-container .box .content .price span {
+    color: #666;
+    font-size: 1.5rem;
+    text-decoration: line-through;
+}
+
+/* Discount Badge */
+.packages .box-container .box .discount-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #f00;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    font-size: 1.3rem;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* Button Styles */
+.packages .box-container .box .btn {
+    background-color: var(--orange);
+    color: #eee;
+    padding: 1rem 2rem;
+    font-size: 1.6rem;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    margin-top: 1rem;
+    cursor: pointer; /* Ensure cursor indicates it's clickable */
+}
+
+.packages .box-container .box .btn:hover {
+    background-color: #eee;
+    color: var(--orange);
+    border-style: solid;
+    border-color: var(--orange);
+}
+.services {
+    padding: 4rem 2rem; /* Add padding for breathing space */
+    background: #f8f9fa; /* Light background for contrast */
+}
+
+.services .heading {
+    text-align: center;
+    margin-bottom: 2rem; /* Space below heading */
+}
+
+.services .heading span {
+    font-size: 3.5rem;
+    color:var(--orange);
+}
+
+.services .box-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem; /* Space between boxes */
+    justify-content: center; /* Center align boxes */
+}
+
+.services .box-container .box {
+    flex: 1 1 25rem; /* Responsive size */
+    border-radius: .5rem; /* Rounded corners */
+    padding: 2rem; /* Inner padding */
+    background: #fff; /* White background for each box */
+    text-align: center; /* Center text */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth transition effects */
+}
+
+.services .box-container .box i {
+    padding: 1rem;
+    font-size: 5rem; /* Large icon size */
+    color: var(--orange); /* Use a variable for color */
+}
+
+.services .box-container .box h3 {
+    font-size: 2.5rem; /* Heading size */
+    color: #333; /* Darker text color */
+    margin-top: 1rem; /* Space above headings */
+}
+
+.services .box-container .box p {
+    font-size: 1.5rem; /* Font size for paragraph */
+    color: #666; /* Grey text for description */
+    padding: 1rem 0; /* Space above and below paragraph */
+}
+
+.services .box-container .box:hover {
+    transform: translateY(-5px); /* Slight lift effect on hover */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Enhanced shadow on hover */
+}
+
+
+
+.gallery .box-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.gallery .box-container .box {
+    overflow: hidden;
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, .1);
+    border: 1rem solid #fff;
+    border-radius: .5rem;
+    flex: 1 1 30rem;
+    height: 25rem;
+    position: relative;
+    transition: transform 0.3s ease; /* Added for smooth scaling */
+}
+
+.gallery .box-container .box img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.gallery .box-container .box .content {
+    position: absolute;
+    top: -100%;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    text-align: center;
+    background: rgba(0, 0, 0, .7);
+    padding: 2rem;
+    padding-top: 5rem;
+    transition: top 0.5s ease; /* Smooth transition for content */
+}
+
+.gallery .box-container .box:hover .content {
+    top: 0;
+}
+
+.gallery .box-container .box:hover {
+    transform: scale(1.05); /* Subtle scaling effect on hover */
+}
+
+.gallery .box-container .box:hover .content h3 {
+    font-size: 2rem;
+    color: var(--orange);
+    padding: .5rem 0;
+}
+
+.gallery .box-container .box .content p {
+    font-size: 1.5rem;
+    color: #eee;
+    padding: .5rem 0;
+}
+
+
+.review {
+    padding: 4rem 2rem;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.review .heading {
+    font-size: 3rem;
+    margin-bottom: 3rem;
+    color: #333;
+}
+
+.review .swiper-wrapper {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+}
+
+.review .swiper-slide {
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 400px; /* Set max width for each review box */
+    margin: 0 1rem;
+    scroll-snap-align: start;
+}
+
+.review .box {
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.1);
+    border-radius: 0.5rem;
+    background: #fff;
+    transition: transform 0.2s;
+}
+
+.review .box:hover {
+    transform: translateY(-5px); /* Lift effect on hover */
+}
+
+.review .box img {
+    height: 13rem;
+    width: 13rem;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+}
+
+.review .box h3 {
+    color: #333;
+    font-size: 2.5rem;
+}
+
+.review .box p {
+    color: #666;
+    font-size: 1.5rem;
+    padding: 1rem 0;
+}
+
+.review .box .stars i {
+    color: var(--orange);
+    font-size: 1.7rem;
+}
+.contact {
+    padding: 5rem 0;
+}
+
+.contact .row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    align-items: center;
+    justify-content: center; /* Center align elements */
+}
+
+.contact .row .image {
+    flex: 1 1 35rem;
+    overflow: hidden; /* Prevent overflow */
+}
+
+.contact .row .image img {
+    width: 100%;
+    border-radius: 0.5rem; /* Smooth edges */
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.2); /* Subtle shadow */
+}
+
+.contact .row form {
+    flex: 1 1 50rem;
+    padding: 2rem;
+    background-color: white; /* White background for form */
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.1);
+    border-radius: 0.5rem;
+    transition: transform 0.3s; /* Smooth transform on hover */
+}
+
+.contact .row form:hover {
+    transform: translateY(-0.5rem); /* Lift effect on hover */
+}
+
+.contact .row form .inputBox {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+/* Success and error message styles */
+.message {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.message.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.message.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.contact .row form .inputBox input, 
+.contact .row form textarea {
+    width: 49%;
+    margin: 1rem 0;
+    padding: 1rem;
+    font-size: 1.5rem; /* Adjusted font size for better readability */
+    color: #333;
+    background: #f7f7f7;
+    border: 1px solid #ddd; /* Light border for inputs */
+    border-radius: 0.5rem; /* Smooth edges */
+    transition: border 0.3s; /* Smooth border transition */
+    text-transform: none;
+}
+
+.contact .row form .inputBox input:focus,
+.contact .row form textarea:focus {
+    border-color: var(--orange); /* Highlight border color on focus */
+    outline: none; /* Remove default outline */
+}
+
+.contact .row form textarea {
+    height: 15rem;
+    resize: none; /* Disable resizing */
+    width: 100%;
+    border: 1px solid #ddd; /* Light border for textarea */
+}
+
+.contact .row form .btn {
+    background-color: var(--orange); /* Use primary color for the button */
+    color: white; /* White text for contrast */
+    font-size: 1.7rem; /* Increased font size */
+    padding: 1rem; /* Padding for button */
+    border: none; /* Remove default border */
+    border-radius: 0.5rem; /* Smooth edges */
+    cursor: pointer; /* Change cursor on hover */
+    transition: background-color 0.3s; /* Smooth background transition */
+}
+
+.contact .row form .btn:hover {
+    background-color: darkorange; /* Darker shade on hover */
+}
+.brand {
+    padding: 3rem 1rem;
+    text-align: center; /* Center align the text */
+    background: #f9f9f9; /* Light background for contrast */
+}
+
+.brand .heading {
+    font-size: 3rem; /* Size of the heading */
+    margin-bottom: 2rem; /* Spacing below the heading */
+    color: #333; /* Dark text color */
+    position: relative; /* Position for the pseudo-element */
+    font-weight: bold; /* Make the text bold */
+}
+
+/* Highlighting effect for the words */
+.highlight {
+    position: relative;
+    display: inline-block; /* Inline-block to allow positioning */
+    color: #FF5722; /* Change to your preferred highlight color */
+}
+
+/* Adding a decorative line beneath the heading */
+.highlight::after {
+    content: ''; /* Empty content for the pseudo-element */
+    display: block; /* Block to create space below */
+    width: 100%; /* Full width of the word */
+    height: 4px; /* Height of the line */
+    position: absolute; /* Absolute positioning */
+    bottom: -6px; /* Position below the text */
+    left: 0; /* Align to the left */
+    border-radius: 2px; /* Rounded corners */
+}
+
+/* Style for logos */
+.logos {
+    display: flex; /* Use flexbox for layout */
+    justify-content: center; /* Center align logos */
+    flex-wrap: wrap; /* Allow wrapping for responsiveness */
+    gap: 2rem; /* Spacing between logos */
+}
+
+.logos img {
+    width: 15%; /* Set width of images */
+    max-width: 120px; /* Limit max width for larger screens */
+    aspect-ratio: 3/2; /* Maintain aspect ratio */
+    object-fit: contain; /* Contain images within the given space */
+    
+    transition: transform 0.3s ease; /* Smooth transition for hover effect */
+}
+
+/* Hover effect for logos */
+.logos img:hover {
+    transform: scale(1.1); /* Slightly enlarge on hover */
+}
+
+
+.footer {
+    background: #333;
+    padding: 2rem 1rem; /* Add padding for better spacing */
+}
+
+.footer .box-container {
+    display: flex; /* Ensure boxes are in a row */
+    justify-content: space-between; /* Space out boxes evenly */
+    align-items: flex-start; /* Align items to the start */
+    flex-wrap: wrap; /* Wrap items on smaller screens */
+}
+
+.footer .box-container .box {
+    padding: 1rem;
+    flex: 1; /* Allow each box to take equal space */
+    min-width: 200px; /* Set a minimum width for boxes */
+}
+
+.footer .box-container .box h3 {
+    font-size: 1.5rem;
+    padding: .7rem 0;
+    color: #fff;
+}
+
+.footer .box-container .box p {
+    font-size: 1.2rem; /* Adjusted font size for readability */
+    padding: .7rem 0;
+    color: #eee;
+}
+
+.footer .box-container .box a {
+    display: block;
+    font-size: 1.2rem; /* Adjusted font size for readability */
+    padding: .7rem 0;
+    color: #eee;
+}
+
+.footer .box-container .box a:hover {
+    color: var(--orange);
+    text-decoration: underline;
+}
+
+.footer .credit {
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: 1rem;
+    font-size: 2rem;
+    font-weight: normal;
+    color: #fff;
+    border-top: .1rem solid rgba(255,255,255,.2);
+}
+
+.footer .credit span {
+    color: var(--orange);
+}
+
+
+/* Filter Section */
+.filter-container {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.filter-container select {
+    padding: 1rem;
+    font-size: 1.5rem;
+    border: 1px solid #ccc;
+    border-radius: 0.5rem;
+    background-color: #fff;
+    color: #333;
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+}
+
+.filter-container select:hover {
+    border-color: var(--orange);
+}
+
+.filter-container select:focus {
+    border-color: var(--orange);
+    outline: none;
+}
+
+/* Advanced Filter Sorting */
+.filter-container .sort-price {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.filter-container .sort-price button {
+    padding: 1rem;
+    font-size: 1.5rem;
+    background-color: var(--orange);
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.filter-container .sort-price button:hover {
+    background-color: #eee;
+    color: var(--orange);
+    border-style: solid;
+    border-color: var(--orange);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .packages .box-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .filter-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .packages .box-container .box {
+        flex-basis: 100%; /* Make boxes full width on small screens */
+    }
+}
+/* media queries */
+@media  (max-width:1200px)
+{
+    html 
+    {
+        font-size: 55%;
+    }
+}
+@media (max-width: 768px) {
+    header {
+        padding: 1rem 4%;
+    }
+
+    header .navbar {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #333;
+        padding: 1rem 0;
+    }
+
+    header .navbar.active {
+        display: flex;
+    }
+
+    header .navbar a {
+        display: block;
+        margin: 1rem 0;
+        text-align: center;
+    }
+
+    header .icons {
+        gap: 1rem;
+    }
+}
+/* Responsive Design for Smaller Screens */
+@media (max-width: 768px) {
+    .login-form-container form, .register-form-container form {
+        width: 80%;
+        padding: 1.5rem;
+    }
+
+    #form-close {
+        top: 1.5rem;
+        right: 2rem;
+        font-size: 3rem;
+    }
+}
+
+@media  (max-width:768px)
+{
+  #menu-bar
+  {
+    display: initial;
+  }
+  header .navbar{
+    position: absolute;
+    top: 100%; right: 0; left: 0;
+    background: #333;
+    border-top: 1rem solid rgba(255,255,255,.2);
+    padding: 1rem 2rem;
+    clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+  }
+  header .navbar .active {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+  }
+  header .navbar a{
+   display: block;
+   border-radius: .5rem;
+   padding: 1.5rem;
+   margin: 1.5rem 0;
+   background: #222;
+  }
+}
+@media (max-width:450px)
+{
+    html
+    {
+        font-size: 50%;
+    }
+    .heading span 
+    {
+        font-size: 2.5rem;
+    }
+    .contact .row form .inputBox input
+    {
+        width: 100%;
+
+    }
+}

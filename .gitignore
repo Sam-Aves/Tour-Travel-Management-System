@@ -1,0 +1,29 @@
+# ─── Database credentials — NEVER commit ───────────────────────
+db_connection.php
+
+# ─── Environment / config ───────────────────────────────────────
+.env
+config.php
+
+# ─── Large video assets (GitHub 100 MB hard limit) ──────────────
+# vid-5.mp4 is ~100 MB and will be rejected by GitHub.
+# Remove these lines only if all your videos are under 50 MB.
+images/vid-5.mp4
+# images/vid-3.mp4   # ~15 MB — fine to keep; uncomment to exclude
+
+# ─── Old / duplicate project folder ─────────────────────────────
+TOUR & TRAVEL/
+
+# ─── OS / editor junk ───────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# ─── PHP runtime files ──────────────────────────────────────────
+*.log
+*.tmp
+error_log
+
+# ─── Node (if ever added) ───────────────────────────────────────
+node_modules/
